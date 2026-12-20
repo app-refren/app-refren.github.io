@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refren — домашнє з нотаток уроку за кілька хвилин</title>
+  <meta name="description" content="Refren робить із нотаток або запису уроку домашнє завдання, підсумок для учня й картки — і пам'ятає кожного учня. Ви перевіряєте все перед надсиланням.">
+  <meta name="theme-color" content="#401010">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Refren — домашнє з нотаток уроку за кілька хвилин">
+  <meta property="og:description" content="Робочий простір для приватних викладачів мов. З пам'яттю про кожного учня.">
+  <meta property="og:image" content="https://app-refren.github.io/assets/img/logo-round.png">
+  <meta property="og:url" content="https://app-refren.github.io/">
+  <link rel="canonical" href="https://app-refren.github.io/">
+  <link rel="alternate" hreflang="uk" href="https://app-refren.github.io/">
+  <link rel="alternate" hreflang="en" href="https://app-refren.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://app-refren.github.io/">
+  <meta property="og:locale" content="uk_UA">
+
+  <link rel="icon" type="image/png" href="assets/img/logo-round.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-round.png">
+  <link rel="preload" href="assets/fonts/KyivTypeSans-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/KyivTypeSans-Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Перейти до змісту</a>
+<div class="cursor is-hidden" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Refren — на початок">
+      <img class="nav__logo-dark" src="assets/img/logo-full.png" alt="Refren" width="745" height="281">
+      <img class="nav__logo-light" src="assets/img/logo-full-light.png" alt="" width="745" height="281">
+    </a>
+    <nav class="nav__links" aria-label="Основна навігація">
+      <a href="#how">Як це працює</a>
+      <a href="#features">Можливості</a>
+      <a href="#privacy">Приватність</a>
+      <a href="#team">Команда</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="en/index.html" class="lang" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <a href="https://refren-beta.app-refren.workers.dev/login" class="btn btn--ghost btn--sm">Я бета-тестер</a>
+      <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage btn--sm">Стати бета-тестером</a>
+    </div>
+    <button class="nav__burger" aria-label="Меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how">Як це працює</a>
+    <a href="#features">Можливості</a>
+    <a href="#privacy">Приватність</a>
+    <a href="#team">Команда</a>
+    <a href="en/index.html" hreflang="en" lang="en">English</a>
+    <a href="https://refren-beta.app-refren.workers.dev/login">Я бета-тестер</a>
+    <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage">Стати бета-тестером</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__b aurora__b--1"></span>
+    <span class="aurora__b aurora__b--2"></span>
+    <span class="aurora__b aurora__b--3"></span>
+  </div>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="hero__kicker fade">Робочий простір для приватних викладачів мов</p>
+      <h1 class="hero__title">
+        <span class="line"><span class="reveal-line">Нотатки після уроку</span></span>
+        <span class="line"><span class="reveal-line">→ <span class="rotator" aria-hidden="true"><span class="rotator__word is-on">домашнє</span><span class="rotator__word">підсумок</span><span class="rotator__word">картки</span><span class="rotator__word">список слів</span></span><span class="sr-only">домашнє, підсумок, картки</span></span></span>
+        <span class="line"><span class="reveal-line"><em>за кілька хвилин</em></span></span>
+      </h1>
+      <p class="hero__lead fade" style="--d:.5s">Refren аналізує урок, оновлює пам'ять про учня й готує матеріали. Ви перевіряєте все, перш ніж учень це побачить.</p>
+      <div class="hero__actions fade" style="--d:.65s">
+        <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--wine">Стати бета-тестером <span class="arrow">→</span></a>
+        <a href="#how" class="btn btn--ghost">Як це працює</a>
+      </div>
+      <p class="hero__note fade" style="--d:.8s">Бета відкрита · Windows і macOS</p>
+    </div>
+
+    <div class="hero__demo fade" style="--d:.3s" aria-hidden="true">
+      <div class="demo-card demo-notes" data-tilt>
+        <div class="demo-card__head"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-card__title">Нотатки · приклад</span></div>
+        <ul class="demo-notes__list">
+          <li><b>deadline</b> — дедлайн</li>
+          <li><b>to follow up</b></li>
+          <li><s>I am working here since</s> → I have been working</li>
+          <li><s>She have</s> → She has</li>
+          <li>P: <b>schedule</b> /ˈʃedjuːl/</li>
+        </ul>
+        <div class="demo-caret"></div>
+      </div>
+      <div class="demo-card demo-out" data-tilt>
+        <div class="demo-out__brand"><img src="assets/img/monogram.png" alt=""><span>Готово до перевірки</span></div>
+        <div class="demo-chips">
+          <span class="chip chip--sage">Домашнє завдання</span>
+          <span class="chip">Підсумок для учня</span>
+          <span class="chip">Список слів</span>
+          <span class="chip">Картки Quizlet</span>
+          <span class="chip">Speaking cards</span>
+        </div>
+        <div class="demo-send"><span>Перевірити й надіслати</span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <svg class="hero__edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,90 L0,52 C180,20 360,8 560,34 C760,60 920,78 1110,46 C1250,22 1360,30 1440,40 L1440,90 Z"/></svg>
+</section>
+
+<!-- ============================== PROBLEM ============================== -->
+<section class="section problem" id="problem">
+  <div class="container problem__grid">
+    <div class="problem__lead">
+      <figure class="ill"><img src="assets/img/ill/tired-teacher.webp" alt="Викладачка ввечері за столом із зошитами й ноутбуком" loading="lazy" width="1000" height="667"></figure>
+      <blockquote class="quote">
+        <p>«Я ненавиджу створювати уроки. Я&nbsp;люблю викладати.»</p>
+        <cite>Репетитор англійської, ~20 учнів</cite>
+      </blockquote>
+      <blockquote class="quote quote--small">
+        <p>«Слово записали в чат, але ми до нього так і не повертаємось.»</p>
+        <cite>Учень, з інтерв'ю</cite>
+      </blockquote>
+    </div>
+    <div class="problem__side">
+    <h2 class="h2 problem__title">Урок закінчився.<br>А робота — <span class="accent">ні</span>.</h2>
+    <div class="stats">
+      <div class="stat"><div class="stat__num">30–60<small> хв</small></div><p>підготовки до кожного уроку — і ще до години роботи після нього. Неоплачуваної.</p></div>
+      <div class="stat"><div class="stat__num">8<small> з 11</small></div><p>викладачів працюють понад 2 години на тиждень поза уроками. П'ятеро з них — 5–10 годин.</p></div>
+      <div class="stat"><div class="stat__num">16<small> з 18</small></div><p>уже користуються ШІ. Але ChatGPT не пам'ятає учня — його доводиться описувати з нуля.</p></div>
+      <div class="stat"><div class="stat__num">6+<small> місць</small></div><p>де живе контекст учня: зошит, Word, Notion, Telegram — і голова викладача.</p></div>
+      <p class="stats__source">Джерело: 8 інтерв'ю з викладачами та анкета реєстрації на бета-тест Refren, 2026.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HOW ============================== -->
+<section class="section how" id="how">
+  <div class="container">
+    <div class="head">
+      <h2 class="h2">Чотири кроки від уроку до домашнього</h2>
+      <p class="head__aside">Нотатки — основний і найшвидший спосіб. Запис уроку — за бажанням і лише за згодою всіх учасників.</p>
+    </div>
+    <div class="how__grid">
+    <figure class="ill"><img src="assets/img/ill/three-steps.webp" alt="Нотатки й запис уроку → Refren → домашнє завдання" loading="lazy" width="1000" height="667"></figure>
+    <ol class="steps">
+      <li class="step">
+        <span class="step__num">1</span>
+        <h3>Нотатки або запис</h3>
+        <p>Вставте нотатки: лексику, помилки «сказав → правильно», «P:» для вимови. Або запишіть урок у Chrome чи Edge, або завантажте транскрипт.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">2</span>
+        <h3>Аналіз</h3>
+        <p>Refren знаходить справжні помилки, нову лексику, вимову, теми й сильні сторони — і оновлює пам'ять про учня.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">3</span>
+        <h3>Матеріали</h3>
+        <p>Домашнє саме з цього уроку, підсумок для Telegram, список слів, картки Quizlet і speaking cards.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">4</span>
+        <h3>Ви перевіряєте</h3>
+        <p>Редагуйте, створіть заново або натисніть «Надіслати». Жоден матеріал не йде учню без вас.</p>
+      </li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEATURES ============================== -->
+<section class="section features" id="features">
+  <div class="container features__grid">
+    <div class="features__intro">
+      <h2 class="h2">Усе, що потрібно між уроками</h2>
+      <p class="muted">Кожен матеріал можна відредагувати вручну, скопіювати з форматуванням Telegram або створити заново з «Приміткою для Refren».</p>
+      <figure class="ill"><img src="assets/img/ill/tasks.webp" alt="Годинник, зошити, картки й ноутбук — усе, що викладач робить між уроками" loading="lazy" width="1000" height="667"></figure>
+    </div>
+    <ul class="flist">
+      <li><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><div><h3>Домашнє з повторенням</h3><p>Вправи з помилок і лексики уроку + 3 слова з минулого уроку та 2 зі старіших.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><div><h3>Підсумок для учня</h3><p>Дружній підсумок, готовий до Telegram.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg><div><h3>Список слів</h3><p>Уся нова лексика з перекладами.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="12" height="14" rx="2"/><rect x="9" y="3" width="12" height="14" rx="2"/></svg><div><h3>Картки Quizlet</h3><p>П'ять форматів: EN → UA, визначення, пропуски та інші.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c.5-3 2.5-5 5-5s4.5 2 5 5M11 20c.5-3 2.5-5 5-5s4.5 2 5 5"/></svg><div><h3>Speaking cards</h3><p>Рольові картки на двох: діалог і шпаргалка.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 5h12v9H9l-4 3v-3H4z"/><path d="M14 17h3l3 3v-3h1V9h-2"/></svg><div><h3>Запитайте Refren</h3><p>Чат поруч з уроком. Кожну зміну можна скасувати.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg><div><h3>Дошка прогресу</h3><p>Теми учня: потребує роботи → покращується → засвоєно.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 4 3z"/></svg><div><h3>Telegram</h3><p>Учень підключається один раз — і нотатки завжди йдуть правильній людині.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== MEMORY + CONTROL ============================== -->
+<section class="section duo">
+  <div class="container duo__grid">
+    <article class="panel">
+      <figure class="ill ill--panel"><img src="assets/img/ill/students.webp" alt="Викладачка за ноутбуком, поруч картки учнів" loading="lazy" width="1000" height="667"></figure>
+      <p class="panel__kicker">Не ще один генератор уроків</p>
+      <h2 class="h3">Refren пам'ятає кожного учня</h2>
+      <p class="muted">Кожен наступний урок враховує попередні: історія навчання, нотатки, лексика, помилки й прогрес — в одному місці.</p>
+      <div class="board">
+        <div class="board__row"><span>Present Perfect Continuous</span><span class="pill pill--good">засвоєно</span></div>
+        <div class="board__row"><span>Deadlines &amp; scheduling</span><span class="pill pill--mid">покращується</span></div>
+        <div class="board__row"><span>Subject-verb agreement</span><span class="pill pill--low">потребує роботи</span></div>
+      </div>
+      <p class="small muted">Приклад. Статус змінюється за реальними уроками: правильно на трьох уроках поспіль — «засвоєно».</p>
+    </article>
+    <article class="panel panel--sage">
+      <figure class="ill ill--panel"><img src="assets/img/ill/review.webp" alt="Викладачка перевіряє матеріали Refren на ноутбуці" loading="lazy" width="1000" height="667"></figure>
+      <p class="panel__kicker">Ви — головні</p>
+      <h2 class="h3">Рішення завжди за вами</h2>
+      <p>Refren готує чернетки. Ви перевіряєте, редагуєте й самі натискаєте «Надіслати».</p>
+      <ul class="checks">
+        <li>Нічого не потрапляє до учня автоматично</li>
+        <li>Кожен матеріал можна відредагувати вручну</li>
+        <li>Будь-яку зміну можна скасувати</li>
+        <li>Refren не вигадує помилок — лише те, що є в нотатках</li>
+      </ul>
+      <p class="panel__stamp">100% матеріалів спершу бачите ви.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============================== PRIVACY ============================== -->
+<section class="section privacy" id="privacy">
+  <div class="container">
+    <div class="head">
+      <h2 class="h2">Дані учнів — на вашому комп'ютері</h2>
+    </div>
+    <div class="privacy__grid">
+      <div class="pitem"><h3>Локально й зашифровано</h3><p>Дані зберігаються на вашому комп'ютері з шифруванням AES-256 і видаляються на ваш запит.</p></div>
+      <div class="pitem"><h3>Без імен</h3><p>Імена прибираються перед тим, як текст іде до ШІ. Провайдери нічого не зберігають і не навчаються на ваших даних.</p></div>
+      <div class="pitem"><h3>Без реклами й трекінгу</h3><p>Жодної аналітики. Нічого не надсилається команді Refren.</p></div>
+      <div class="pitem"><h3>Нотатки за замовчуванням</h3><p>Запис уроку вмикається лише за вашим бажанням і за згодою всіх учасників.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEAM + CONTACT ============================== -->
+<section class="section team" id="team">
+  <div class="container team__grid">
+    <div>
+      <h2 class="h2">Команда</h2>
+      <p class="muted team__intro">Ми будуємо Refren разом із викладачами, які його тестують.</p>
+      <ul class="people">
+        <li class="person">
+          <img class="person__photo" src="assets/img/team/victoria.jpg" alt="Вікторія" loading="lazy" width="480" height="480">
+          <h3>Вікторія</h3>
+          <p>Викладачка англійської. Продукт і бізнес.</p>
+        </li>
+        <li class="person">
+          <img class="person__photo" src="assets/img/team/maria.jpg" alt="Марія" loading="lazy" width="480" height="480">
+          <h3>Марія</h3>
+          <p>Розробка, ШІ та дизайн продукту.</p>
+        </li>
+        <li class="person">
+          <img class="person__photo" src="assets/img/team/adriana.jpg" alt="Адріана" loading="lazy" width="480" height="480">
+          <h3>Адріана</h3>
+          <p>SMM і маркетинг. Instagram і спільнота.</p>
+        </li>
+      </ul>
+      <div class="beta-note">
+        <figure class="ill"><img src="assets/img/ill/beta.webp" alt="Викладачка тримає картку з логотипом Refren" loading="lazy" width="1000" height="667"></figure>
+        <div><p><b>Бета-тест відкритий.</b> Ваші відгуки формують продукт.</p><a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage btn--sm">Стати бета-тестером <span class="arrow">→</span></a></div>
+      </div>
+    </div>
+
+    <div class="contact" id="contact">
+      <h2 class="h3">Напишіть нам</h2>
+      <p class="muted">Маєте питання про Refren чи пропозицію? Відповімо особисто.</p>
+      <form class="form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="f-topic">Тема</label>
+          <select id="f-topic" name="topic">
+            <option value="question">Питання про Refren</option>
+            <option value="school">Мовна школа / співпраця</option>
+            <option value="other">Інше</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Ім'я</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-msg">Повідомлення</label>
+          <textarea id="f-msg" name="message" rows="4" required maxlength="3000" placeholder="Наприклад: викладаю англійську онлайн, 12 учнів"></textarea>
+        </div>
+        <!-- honeypot: hidden from people, bots fill it -->
+        <div class="hp" aria-hidden="true"><label for="f-web">Сайт</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="form__foot">
+          <button type="submit" class="btn btn--sage">Надіслати</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <p class="contact__alt">Або: <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a> · <a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram @refren.app</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section faq">
+  <div class="container">
+    <div class="head"><h2 class="h2">Часті запитання</h2></div>
+    <div class="faq__list">
+      <details><summary>Чи обов'язково записувати урок?</summary><div class="faq__a"><p>Ні. Основний режим — ваші нотатки після уроку: це найшвидше й працює на будь-якому ноутбуці. Запис — лише за бажанням і зі згодою всіх учасників.</p></div></details>
+      <details><summary>Чи надсилає Refren щось учням сам?</summary><div class="faq__a"><p>Ніколи. Refren готує чернетки, а ви перевіряєте, редагуєте й самі натискаєте «Надіслати».</p></div></details>
+      <details><summary>Де зберігаються дані учнів?</summary><div class="faq__a"><p>На вашому комп'ютері, у зашифрованому вигляді. Без реклами й аналітики; нічого не надсилається команді Refren.</p></div></details>
+      <details><summary>На яких комп'ютерах працює Refren?</summary><div class="faq__a"><p>Windows і macOS. Для запису уроку потрібні Chrome або Edge і навушники.</p></div></details>
+      <details><summary>Що буде, якщо ШІ недоступний?</summary><div class="faq__a"><p>Refren перейде в базовий режим: вбудований аналізатор нотаток усе одно створить урок. Коли ШІ знову доступний, уроки оновляться автоматично.</p></div></details>
+      <details><summary>Як отримати доступ до бета-версії?</summary><div class="faq__a"><p>Заповніть <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener">анкету бета-тестера</a>. Ми надішлемо вам пароль особисто — після входу можна завантажити Refren і переглянути інструкцію.</p></div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <img class="footer__logo" src="assets/img/logo-full-light.png" alt="Refren" width="745" height="281">
+      <p class="footer__tag">Refren робить викладача сильнішим, а викладання — людським.</p>
+    </div>
+    <nav class="footer__links" aria-label="Посилання у футері">
+      <a href="#how">Як це працює</a>
+      <a href="#features">Можливості</a>
+      <a href="#privacy">Приватність</a>
+      <a href="#team">Команда</a>
+      <a href="#contact">Контакти</a>
+      <a href="https://refren-beta.app-refren.workers.dev/login">Вхід для бета-тестерів</a>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> Refren · Зроблено в Україні</span>
+    <span><a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

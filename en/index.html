@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refren — homework from your lesson notes in minutes</title>
+  <meta name="description" content="Refren turns your lesson notes or recording into homework, a student summary and flashcards — and remembers every student. You review everything before it's sent.">
+  <meta name="theme-color" content="#401010">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Refren — homework from your lesson notes in minutes">
+  <meta property="og:description" content="A workspace for private language tutors. With a memory of every student.">
+  <meta property="og:image" content="https://app-refren.github.io/assets/img/logo-round.png">
+  <meta property="og:url" content="https://app-refren.github.io/en/">
+  <link rel="canonical" href="https://app-refren.github.io/en/">
+  <link rel="alternate" hreflang="uk" href="https://app-refren.github.io/">
+  <link rel="alternate" hreflang="en" href="https://app-refren.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://app-refren.github.io/">
+  <meta property="og:locale" content="en_US">
+
+  <link rel="icon" type="image/png" href="../assets/img/logo-round.png">
+  <link rel="apple-touch-icon" href="../assets/img/logo-round.png">
+  <link rel="preload" href="../assets/fonts/KyivTypeSans-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="../assets/fonts/KyivTypeSans-Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="cursor is-hidden" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Refren — back to top">
+      <img class="nav__logo-dark" src="../assets/img/logo-full.png" alt="Refren" width="745" height="281">
+      <img class="nav__logo-light" src="../assets/img/logo-full-light.png" alt="" width="745" height="281">
+    </a>
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#team">Team</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="../index.html" class="lang" hreflang="uk" lang="uk" aria-label="Українська версія">UA</a>
+      <a href="https://refren-beta.app-refren.workers.dev/login" class="btn btn--ghost btn--sm">I'm a beta tester</a>
+      <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage btn--sm">Become a beta tester</a>
+    </div>
+    <button class="nav__burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#team">Team</a>
+    <a href="../index.html" hreflang="uk" lang="uk">Українська</a>
+    <a href="https://refren-beta.app-refren.workers.dev/login">I'm a beta tester</a>
+    <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage">Become a beta tester</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__b aurora__b--1"></span>
+    <span class="aurora__b aurora__b--2"></span>
+    <span class="aurora__b aurora__b--3"></span>
+  </div>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="hero__kicker fade">A workspace for private language tutors</p>
+      <h1 class="hero__title">
+        <span class="line"><span class="reveal-line">Lesson notes</span></span>
+        <span class="line"><span class="reveal-line">→ <span class="rotator" aria-hidden="true"><span class="rotator__word is-on">homework</span><span class="rotator__word">summary</span><span class="rotator__word">flashcards</span><span class="rotator__word">word list</span></span><span class="sr-only">homework, summary, flashcards</span></span></span>
+        <span class="line"><span class="reveal-line"><em>in minutes</em></span></span>
+      </h1>
+      <p class="hero__lead fade" style="--d:.5s">Refren analyses the lesson, updates its memory of the student and prepares materials. You review everything before the student sees it.</p>
+      <div class="hero__actions fade" style="--d:.65s">
+        <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--wine">Become a beta tester <span class="arrow">→</span></a>
+        <a href="#how" class="btn btn--ghost">How it works</a>
+      </div>
+      <p class="hero__note fade" style="--d:.8s">Beta is open · Windows and macOS</p>
+    </div>
+
+    <div class="hero__demo fade" style="--d:.3s" aria-hidden="true">
+      <div class="demo-card demo-notes" data-tilt>
+        <div class="demo-card__head"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-card__title">Notes · example</span></div>
+        <ul class="demo-notes__list">
+          <li><b>deadline</b> — дедлайн</li>
+          <li><b>to follow up</b></li>
+          <li><s>I am working here since</s> → I have been working</li>
+          <li><s>She have</s> → She has</li>
+          <li>P: <b>schedule</b> /ˈʃedjuːl/</li>
+        </ul>
+        <div class="demo-caret"></div>
+      </div>
+      <div class="demo-card demo-out" data-tilt>
+        <div class="demo-out__brand"><img src="../assets/img/monogram.png" alt=""><span>Ready for review</span></div>
+        <div class="demo-chips">
+          <span class="chip chip--sage">Homework</span>
+          <span class="chip">Student summary</span>
+          <span class="chip">Word list</span>
+          <span class="chip">Quizlet cards</span>
+          <span class="chip">Speaking cards</span>
+        </div>
+        <div class="demo-send"><span>Review &amp; send</span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <svg class="hero__edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,90 L0,52 C180,20 360,8 560,34 C760,60 920,78 1110,46 C1250,22 1360,30 1440,40 L1440,90 Z"/></svg>
+</section>
+
+<!-- ============================== PROBLEM ============================== -->
+<section class="section problem" id="problem">
+  <div class="container problem__grid">
+    <div class="problem__lead">
+      <figure class="ill"><img src="../assets/img/ill/tired-teacher.webp" alt="A tutor at her desk in the evening with notebooks and a laptop" loading="lazy" width="1000" height="667"></figure>
+      <blockquote class="quote">
+        <p>“I hate creating lessons. I&nbsp;love teaching.”</p>
+        <cite>English tutor, ~20 students</cite>
+      </blockquote>
+      <blockquote class="quote quote--small">
+        <p>“I wrote the word in the chat, but we never go back to them.”</p>
+        <cite>Student, from an interview</cite>
+      </blockquote>
+    </div>
+    <div class="problem__side">
+    <h2 class="h2 problem__title">The lesson is over.<br>The work <span class="accent">isn't</span>.</h2>
+    <div class="stats">
+      <div class="stat"><div class="stat__num">30–60<small> min</small></div><p>of prep for every lesson — plus up to an hour of work after it. Unpaid.</p></div>
+      <div class="stat"><div class="stat__num">8<small> of 11</small></div><p>tutors work more than 2 hours a week outside lessons. Five of them, 5–10 hours.</p></div>
+      <div class="stat"><div class="stat__num">16<small> of 18</small></div><p>already use AI. But ChatGPT doesn't remember the student — you have to describe them from scratch.</p></div>
+      <div class="stat"><div class="stat__num">6+<small> places</small></div><p>where a student's context lives: a notebook, Word, Notion, Telegram — and the tutor's head.</p></div>
+      <p class="stats__source">Source: 8 interviews with tutors and the Refren beta sign-up survey, 2026.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HOW ============================== -->
+<section class="section how" id="how">
+  <div class="container">
+    <div class="head">
+      <h2 class="h2">Four steps from lesson to homework</h2>
+      <p class="head__aside">Notes are the main and fastest way. Recording is optional and only with everyone's consent.</p>
+    </div>
+    <div class="how__grid">
+    <figure class="ill"><img src="../assets/img/ill/three-steps.webp" alt="Lesson notes and recording → Refren → homework" loading="lazy" width="1000" height="667"></figure>
+    <ol class="steps">
+      <li class="step">
+        <span class="step__num">1</span>
+        <h3>Notes or recording</h3>
+        <p>Paste your notes: vocabulary, mistakes as “said → correct”, “P:” for pronunciation. Or record the lesson in Chrome or Edge, or upload a transcript.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">2</span>
+        <h3>Analysis</h3>
+        <p>Refren finds real mistakes, new vocabulary, pronunciation, topics and strengths — and updates its memory of the student.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">3</span>
+        <h3>Materials</h3>
+        <p>Homework built from this very lesson, a Telegram summary, a word list, Quizlet cards and speaking cards.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">4</span>
+        <h3>You review</h3>
+        <p>Edit, regenerate or press “Send”. Nothing reaches the student without you.</p>
+      </li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEATURES ============================== -->
+<section class="section features" id="features">
+  <div class="container features__grid">
+    <div class="features__intro">
+      <h2 class="h2">Everything you need between lessons</h2>
+      <p class="muted">Every material can be edited by hand, copied with Telegram formatting or regenerated with a “Note for Refren”.</p>
+      <figure class="ill"><img src="../assets/img/ill/tasks.webp" alt="A clock, notebooks, cards and a laptop — everything a tutor does between lessons" loading="lazy" width="1000" height="667"></figure>
+    </div>
+    <ul class="flist">
+      <li><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><div><h3>Homework with spaced review</h3><p>Exercises from the lesson's mistakes and vocabulary + 3 words from the previous lesson and 2 from older ones.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><div><h3>Student summary</h3><p>A friendly summary, ready for Telegram.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg><div><h3>Word list</h3><p>All new vocabulary with translations.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="12" height="14" rx="2"/><rect x="9" y="3" width="12" height="14" rx="2"/></svg><div><h3>Quizlet cards</h3><p>Five formats: EN → UA, definitions, gap-fills and more.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c.5-3 2.5-5 5-5s4.5 2 5 5M11 20c.5-3 2.5-5 5-5s4.5 2 5 5"/></svg><div><h3>Speaking cards</h3><p>Role-play cards for two: a dialogue and a cheat sheet.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 5h12v9H9l-4 3v-3H4z"/><path d="M14 17h3l3 3v-3h1V9h-2"/></svg><div><h3>Ask Refren</h3><p>A chat next to the lesson. Every change can be undone.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg><div><h3>Progress board</h3><p>Student topics: needs work → improving → mastered.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 4 3z"/></svg><div><h3>Telegram</h3><p>The student connects once — and notes always reach the right person.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== MEMORY + CONTROL ============================== -->
+<section class="section duo">
+  <div class="container duo__grid">
+    <article class="panel">
+      <figure class="ill ill--panel"><img src="../assets/img/ill/students.webp" alt="A tutor at a laptop with student cards beside her" loading="lazy" width="1000" height="667"></figure>
+      <p class="panel__kicker">Not just another lesson generator</p>
+      <h2 class="h3">Refren remembers every student</h2>
+      <p class="muted">Each new lesson builds on the previous ones: learning history, notes, vocabulary, mistakes and progress — in one place.</p>
+      <div class="board">
+        <div class="board__row"><span>Present Perfect Continuous</span><span class="pill pill--good">mastered</span></div>
+        <div class="board__row"><span>Deadlines &amp; scheduling</span><span class="pill pill--mid">improving</span></div>
+        <div class="board__row"><span>Subject-verb agreement</span><span class="pill pill--low">needs work</span></div>
+      </div>
+      <p class="small muted">Example. Statuses follow real lessons: correct three lessons in a row means “mastered”.</p>
+    </article>
+    <article class="panel panel--sage">
+      <figure class="ill ill--panel"><img src="../assets/img/ill/review.webp" alt="A tutor reviewing Refren materials on a laptop" loading="lazy" width="1000" height="667"></figure>
+      <p class="panel__kicker">You're in charge</p>
+      <h2 class="h3">You always decide</h2>
+      <p>Refren prepares drafts. You review, edit and press “Send” yourself.</p>
+      <ul class="checks">
+        <li>Nothing reaches the student automatically</li>
+        <li>Every material can be edited by hand</li>
+        <li>Any change can be undone</li>
+        <li>Refren doesn't invent mistakes — only what's in your notes</li>
+      </ul>
+      <p class="panel__stamp">You see 100% of materials first.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============================== PRIVACY ============================== -->
+<section class="section privacy" id="privacy">
+  <div class="container">
+    <div class="head">
+      <h2 class="h2">Student data stays on your computer</h2>
+    </div>
+    <div class="privacy__grid">
+      <div class="pitem"><h3>Local and encrypted</h3><p>Data is stored on your computer with AES-256 encryption and deleted at your request.</p></div>
+      <div class="pitem"><h3>No names</h3><p>Names are removed before text goes to the AI. Providers store nothing and don't train on your data.</p></div>
+      <div class="pitem"><h3>No ads, no tracking</h3><p>No analytics. Nothing is sent to the Refren team.</p></div>
+      <div class="pitem"><h3>Notes by default</h3><p>Lesson recording turns on only when you choose and with everyone's consent.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEAM + CONTACT ============================== -->
+<section class="section team" id="team">
+  <div class="container team__grid">
+    <div>
+      <h2 class="h2">Team</h2>
+      <p class="muted team__intro">We're building Refren together with the tutors who test it.</p>
+      <ul class="people">
+        <li class="person">
+          <img class="person__photo" src="../assets/img/team/victoria.jpg" alt="Victoria" loading="lazy" width="480" height="480">
+          <h3>Victoria</h3>
+          <p>English teacher. Product and business.</p>
+        </li>
+        <li class="person">
+          <img class="person__photo" src="../assets/img/team/maria.jpg" alt="Maria" loading="lazy" width="480" height="480">
+          <h3>Maria</h3>
+          <p>Development, AI and product design.</p>
+        </li>
+        <li class="person">
+          <img class="person__photo" src="../assets/img/team/adriana.jpg" alt="Adriana" loading="lazy" width="480" height="480">
+          <h3>Adriana</h3>
+          <p>SMM and marketing. Instagram and community.</p>
+        </li>
+      </ul>
+      <div class="beta-note">
+        <figure class="ill"><img src="../assets/img/ill/beta.webp" alt="A tutor holding a card with the Refren logo" loading="lazy" width="1000" height="667"></figure>
+        <div><p><b>The beta is open.</b> Your feedback shapes the product.</p><a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage btn--sm">Become a beta tester <span class="arrow">→</span></a></div>
+      </div>
+    </div>
+
+    <div class="contact" id="contact">
+      <h2 class="h3">Write to us</h2>
+      <p class="muted">Have a question about Refren or a proposal? We'll reply personally.</p>
+      <form class="form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="f-topic">Topic</label>
+          <select id="f-topic" name="topic">
+            <option value="question">Question about Refren</option>
+            <option value="school">Language school / partnership</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="4" required maxlength="3000" placeholder="For example: I teach English online, 12 students"></textarea>
+        </div>
+        <!-- honeypot: hidden from people, bots fill it -->
+        <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="form__foot">
+          <button type="submit" class="btn btn--sage">Send</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <p class="contact__alt">Or: <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a> · <a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram @refren.app</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section faq">
+  <div class="container">
+    <div class="head"><h2 class="h2">Frequently asked questions</h2></div>
+    <div class="faq__list">
+      <details><summary>Do I have to record the lesson?</summary><div class="faq__a"><p>No. The main mode is your notes after the lesson: it's the fastest and works on any laptop. Recording is optional and only with everyone's consent.</p></div></details>
+      <details><summary>Does Refren send anything to students on its own?</summary><div class="faq__a"><p>Never. Refren prepares drafts; you review, edit and press “Send” yourself.</p></div></details>
+      <details><summary>Where is student data stored?</summary><div class="faq__a"><p>On your computer, encrypted. No ads or analytics; nothing is sent to the Refren team.</p></div></details>
+      <details><summary>Which computers does Refren run on?</summary><div class="faq__a"><p>Windows and macOS. Recording a lesson needs Chrome or Edge and headphones.</p></div></details>
+      <details><summary>What if the AI is unavailable?</summary><div class="faq__a"><p>Refren switches to basic mode: the built-in notes analyser still creates the lesson. When the AI is back, lessons update automatically.</p></div></details>
+      <details><summary>How do I get access to the beta?</summary><div class="faq__a"><p>Fill in the <a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener">beta tester form</a>. We'll send you the password personally; after logging in you can download Refren and read the guide.</p></div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <img class="footer__logo" src="../assets/img/logo-full-light.png" alt="Refren" width="745" height="281">
+      <p class="footer__tag">Refren makes the tutor stronger and teaching more human.</p>
+    </div>
+    <nav class="footer__links" aria-label="Footer links">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+      <a href="https://refren-beta.app-refren.workers.dev/login">Beta tester login</a>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> Refren · Made in Ukraine</span>
+    <span><a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>
