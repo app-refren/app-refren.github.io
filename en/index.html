@@ -246,11 +246,12 @@
 
 <!-- ============================== TEAM + CONTACT ============================== -->
 <section class="section team" id="team">
-  <div class="container team__grid">
-    <div>
+  <div class="container">
+    <div class="team__head">
       <h2 class="h2">Team</h2>
       <p class="muted team__intro">We're building Refren together with the tutors who test it.</p>
-      <ul class="people">
+    </div>
+    <ul class="people">
         <li class="person">
           <img class="person__photo" src="../assets/img/team/victoria.jpg" alt="Victoria" loading="lazy" width="480" height="480">
           <h3>Victoria</h3>
@@ -267,15 +268,17 @@
           <p>SMM and marketing. Instagram and community.</p>
         </li>
       </ul>
-      <div class="beta-note">
+
+    <div class="contact" id="contact">
+      <div class="contact__side">
+        <h2 class="h3">Write to us</h2>
+        <p class="muted">Have a question about Refren or a proposal? We'll reply personally.</p>
+        <p class="contact__alt">Or: <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a> · <a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram @refren.app</a></p>
+        <div class="beta-note">
         <figure class="ill"><img src="../assets/img/ill/beta.webp" alt="A tutor holding a card with the Refren logo" loading="lazy" width="1000" height="667"></figure>
         <div><p><b>The beta is open.</b> Your feedback shapes the product.</p><a href="https://forms.gle/uAZBdsBwxTfS7oZ38" target="_blank" rel="noopener" class="btn btn--sage btn--sm">Become a beta tester <span class="arrow">→</span></a></div>
       </div>
-    </div>
-
-    <div class="contact" id="contact">
-      <h2 class="h3">Write to us</h2>
-      <p class="muted">Have a question about Refren or a proposal? We'll reply personally.</p>
+      </div>
       <form class="form" id="contact-form" novalidate>
         <div class="field">
           <label for="f-topic">Topic</label>
@@ -306,7 +309,6 @@
           <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
         </div>
       </form>
-      <p class="contact__alt">Or: <a href="mailto:app.refren@gmail.com">app.refren@gmail.com</a> · <a href="https://www.instagram.com/refren.app/" target="_blank" rel="noopener">Instagram @refren.app</a></p>
     </div>
   </div>
 </section>
