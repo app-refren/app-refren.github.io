@@ -5,7 +5,7 @@
   /* Contact form → Web3Forms → app.refren@gmail.com.
      Paste the Access Key from web3forms.com here (see README). This key is meant to be public:
      it can only send mail to the address it was created for. Empty = form shows the email fallback. */
-  const WEB3FORMS_KEY = "";
+  const WEB3FORMS_KEY = "e6adbfe3-9a7e-4b77-a453-268f932f9d58";
   const FORM_ENDPOINT = "https://api.web3forms.com/submit";
 
   /* Interface messages in the page's language (<html lang="uk"> or "en") */
