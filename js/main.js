@@ -75,18 +75,23 @@
   const hero = $(".hero");
   if (hero && finePointer && !reduceMotion) {
     const cards = $$("[data-tilt]", hero);
+    const glow = $(".hero__glow", hero);
     hero.addEventListener("pointermove", (e) => {
       const r = hero.getBoundingClientRect();
       const x = (e.clientX - r.left) / r.width;
       const y = (e.clientY - r.top) / r.height;
-      hero.style.setProperty("--mx", `${x * 100}%`);
-      hero.style.setProperty("--my", `${y * 100}%`);
+      glow.style.transform = `translate3d(${e.clientX - r.left}px, ${e.clientY - r.top}px, 0)`;
       cards.forEach((c, i) => {
         const k = i ? 1 : -1;
         c.style.transform = `perspective(900px) rotateY(${(x - .5) * 6 * k}deg) rotateX(${-(y - .5) * 5}deg)`;
       });
     });
     hero.addEventListener("pointerleave", () => cards.forEach(c => (c.style.transform = "")));
+  }
+
+  /* Pause the drifting background once the hero is out of view */
+  if (hero && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => hero.classList.toggle("is-offscreen", !e.isIntersecting)).observe(hero);
   }
 
   /* ---------- Hero: rotating word ---------- */

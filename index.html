@@ -7,10 +7,17 @@
   <meta name="description" content="Refren робить із нотаток або запису уроку домашнє завдання, підсумок для учня й картки — і пам'ятає кожного учня. Ви перевіряєте все перед надсиланням.">
   <meta name="theme-color" content="#401010">
 
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refren">
   <meta property="og:title" content="Refren — домашнє з нотаток уроку за кілька хвилин">
   <meta property="og:description" content="Робочий простір для приватних викладачів мов. З пам'яттю про кожного учня.">
-  <meta property="og:image" content="https://app-refren.github.io/assets/img/logo-round.png">
+  <meta property="og:image" content="https://app-refren.github.io/assets/img/preview-uk.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Refren — домашнє з нотаток уроку за кілька хвилин">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://app-refren.github.io/">
   <link rel="canonical" href="https://app-refren.github.io/">
   <link rel="alternate" hreflang="uk" href="https://app-refren.github.io/">
@@ -18,8 +25,32 @@
   <link rel="alternate" hreflang="x-default" href="https://app-refren.github.io/">
   <meta property="og:locale" content="uk_UA">
 
-  <link rel="icon" type="image/png" href="assets/img/logo-round.png">
-  <link rel="apple-touch-icon" href="assets/img/logo-round.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://app-refren.github.io/#org",
+        "name": "Refren",
+        "url": "https://app-refren.github.io/",
+        "logo": "https://app-refren.github.io/assets/img/logo-round.png",
+        "email": "app.refren@gmail.com",
+        "sameAs": ["https://www.instagram.com/refren.app/"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Refren",
+        "url": "https://app-refren.github.io/",
+        "inLanguage": ["uk", "en"],
+        "publisher": { "@id": "https://app-refren.github.io/#org" }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
   <link rel="preload" href="assets/fonts/KyivTypeSans-Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/KyivTypeSans-Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="css/style.css">
@@ -100,7 +131,7 @@
         <div class="demo-caret"></div>
       </div>
       <div class="demo-card demo-out" data-tilt>
-        <div class="demo-out__brand"><img src="assets/img/monogram.png" alt=""><span>Готово до перевірки</span></div>
+        <div class="demo-out__brand"><img src="assets/img/monogram.png" alt="" width="526" height="526"><span>Готово до перевірки</span></div>
         <div class="demo-chips">
           <span class="chip chip--sage">Домашнє завдання</span>
           <span class="chip">Підсумок для учня</span>
@@ -333,7 +364,7 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div>
-      <img class="footer__logo" src="assets/img/logo-full-light.png" alt="Refren" width="745" height="281">
+      <img class="footer__logo" src="assets/img/logo-full-light.png" alt="Refren" loading="lazy" width="745" height="281">
       <p class="footer__tag">Refren робить викладача сильнішим, а викладання — людським.</p>
     </div>
     <nav class="footer__links" aria-label="Посилання у футері">

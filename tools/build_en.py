@@ -22,6 +22,7 @@ T = {
     '"uk_UA"': '"en_US"',
     '<meta property="og:url" content="https://app-refren.github.io/">': '<meta property="og:url" content="https://app-refren.github.io/en/">',
     '<link rel="canonical" href="https://app-refren.github.io/">': '<link rel="canonical" href="https://app-refren.github.io/en/">',
+    "assets/img/preview-uk.jpg": "assets/img/preview-en.jpg",
     # nav
     "Перейти до змісту": "Skip to content",
     "Refren — на початок": "Refren — back to top",

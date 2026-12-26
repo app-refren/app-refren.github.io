@@ -7,10 +7,17 @@
   <meta name="description" content="Refren turns your lesson notes or recording into homework, a student summary and flashcards — and remembers every student. You review everything before it's sent.">
   <meta name="theme-color" content="#401010">
 
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refren">
   <meta property="og:title" content="Refren — homework from your lesson notes in minutes">
   <meta property="og:description" content="A workspace for private language tutors. With a memory of every student.">
-  <meta property="og:image" content="https://app-refren.github.io/assets/img/logo-round.png">
+  <meta property="og:image" content="https://app-refren.github.io/assets/img/preview-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Refren — homework from your lesson notes in minutes">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://app-refren.github.io/en/">
   <link rel="canonical" href="https://app-refren.github.io/en/">
   <link rel="alternate" hreflang="uk" href="https://app-refren.github.io/">
@@ -18,8 +25,32 @@
   <link rel="alternate" hreflang="x-default" href="https://app-refren.github.io/">
   <meta property="og:locale" content="en_US">
 
-  <link rel="icon" type="image/png" href="../assets/img/logo-round.png">
-  <link rel="apple-touch-icon" href="../assets/img/logo-round.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://app-refren.github.io/#org",
+        "name": "Refren",
+        "url": "https://app-refren.github.io/",
+        "logo": "https://app-refren.github.io/assets/img/logo-round.png",
+        "email": "app.refren@gmail.com",
+        "sameAs": ["https://www.instagram.com/refren.app/"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Refren",
+        "url": "https://app-refren.github.io/",
+        "inLanguage": ["uk", "en"],
+        "publisher": { "@id": "https://app-refren.github.io/#org" }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-192.png">
   <link rel="preload" href="../assets/fonts/KyivTypeSans-Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="../assets/fonts/KyivTypeSans-Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="../css/style.css">
@@ -100,7 +131,7 @@
         <div class="demo-caret"></div>
       </div>
       <div class="demo-card demo-out" data-tilt>
-        <div class="demo-out__brand"><img src="../assets/img/monogram.png" alt=""><span>Ready for review</span></div>
+        <div class="demo-out__brand"><img src="../assets/img/monogram.png" alt="" width="526" height="526"><span>Ready for review</span></div>
         <div class="demo-chips">
           <span class="chip chip--sage">Homework</span>
           <span class="chip">Student summary</span>
@@ -333,7 +364,7 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div>
-      <img class="footer__logo" src="../assets/img/logo-full-light.png" alt="Refren" width="745" height="281">
+      <img class="footer__logo" src="../assets/img/logo-full-light.png" alt="Refren" loading="lazy" width="745" height="281">
       <p class="footer__tag">Refren makes the tutor stronger and teaching more human.</p>
     </div>
     <nav class="footer__links" aria-label="Footer links">
